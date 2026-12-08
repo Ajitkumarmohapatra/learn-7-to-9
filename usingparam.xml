@@ -1,0 +1,10 @@
+<suite name="using parameter">
+<test name="parameter">
+<parameter name="url" value="https://testautomationpractice.blogspot.com/">
+
+</parameter>
+<classes>
+<class name="tests.usingParam"/>
+</classes>
+</test>
+</suite>

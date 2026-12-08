@@ -1,0 +1,60 @@
+
+# ==============================
+# Maven build files
+# ==============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# ==============================
+# TestNG reports
+# ==============================
+test-output/
+testng-results.xml
+
+# ==============================
+# Eclipse IDE
+# ==============================
+.settings/
+.classpath
+.project
+
+# ==============================
+# Other IDEs
+# ==============================
+.idea/
+*.iml
+.vscode/
+
+# ==============================
+# Java compiled files
+# ==============================
+*.class
+
+# ==============================
+# Log files
+# ==============================
+*.log
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
+
+# ==============================
+# Local credentials
+# ==============================
+.env
+.env.*
+!.env.example
+config-local.properties

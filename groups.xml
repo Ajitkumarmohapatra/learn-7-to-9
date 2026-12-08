@@ -1,0 +1,17 @@
+<suite name="xyz">
+	<test name="test">
+		<groups>
+		
+			<run>
+			<!--
+				<include name="UAT"></include>
+				<include name="regression"></include>
+				-->
+				<exclude name="UAT"></exclude> 
+			</run>
+			<classes>
+		<class name="tests.GroupDemo"/>
+		</classes>
+		</groups>
+	</test>
+</suite>

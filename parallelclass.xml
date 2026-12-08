@@ -1,0 +1,10 @@
+<suite name="sdfgh" parallel="class" thread-count="2" >
+	<test name="sdvvfgh">
+		<classes>
+		<class name="tests.ParallelClass2"/>
+		<class name="tests.Parallelmethods"/>
+		</classes>
+	</test>
+
+
+</suite>
